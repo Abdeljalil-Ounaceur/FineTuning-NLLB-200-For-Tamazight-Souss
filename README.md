@@ -150,6 +150,7 @@ for sentence in test_sentences:
 
 print("\n" + "=" * 80)
 print("Comparison complete!")
+```
 
 ## 📈 Results
 
